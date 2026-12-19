@@ -1,22 +1,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Outfit:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --bg-base: #f4faf6;
+  --bg-base: #ffffff;
   --bg-surface: #ffffff;
-  --bg-soft: #ecfdf5;
+  --bg-soft: #fef2f2;
   --bg-card: #ffffff;
-  --green-primary: #059669;
-  --green-vibrant: #10b981;
-  --green-deep: #064e3b;
-  --green-dark: #065f46;
-  --green-tint: #ecfdf5;
-  --green-border: #a7f3d0;
-  --text-primary: #06281e;
-  --text-secondary: #334e44;
-  --text-muted: #5c756b;
-  --border-subtle: #d9ece2;
-  --shadow-card: 0 6px 22px rgba(6, 78, 59, 0.07), 0 1px 3px rgba(6, 78, 59, 0.04);
-  --shadow-hover: 0 14px 32px rgba(5, 150, 105, 0.16), 0 4px 10px rgba(6, 78, 59, 0.06);
+  --green-primary: #dc2626;
+  --green-vibrant: #ef4444;
+  --green-deep: #7f1d1d;
+  --green-dark: #991b1b;
+  --green-tint: #fef2f2;
+  --green-border: #fecaca;
+  --text-primary: #2b1111;
+  --text-secondary: #5f3b3b;
+  --text-muted: #8b6b6b;
+  --border-subtle: #f3dada;
+  --shadow-card: 0 6px 22px rgba(127, 29, 29, 0.07), 0 1px 3px rgba(127, 29, 29, 0.04);
+  --shadow-hover: 0 14px 32px rgba(220, 38, 38, 0.16), 0 4px 10px rgba(127, 29, 29, 0.06);
   --font-display: 'Barlow Condensed', 'Inter', sans-serif;
   --font-body: 'Outfit', 'Inter', 'Segoe UI', sans-serif;
 }
@@ -37,12 +37,12 @@ body {
   font-family: var(--font-body);
   background-color: var(--bg-base);
   background-image:
-    radial-gradient(ellipse 65% 45% at 10% -5%, rgba(16, 185, 129, 0.11), transparent 65%),
-    radial-gradient(ellipse 55% 40% at 90% 0%, rgba(5, 150, 105, 0.08), transparent 65%),
+    radial-gradient(ellipse 65% 45% at 10% -5%, rgba(239, 68, 68, 0.11), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 90% 0%, rgba(220, 38, 38, 0.08), transparent 65%),
     repeating-linear-gradient(
       -45deg,
-      rgba(5, 150, 105, 0.018) 0px,
-      rgba(5, 150, 105, 0.018) 1px,
+      rgba(220, 38, 38, 0.018) 0px,
+      rgba(220, 38, 38, 0.018) 1px,
       transparent 1px,
       transparent 14px
     );
@@ -54,8 +54,8 @@ body {
 }
 
 ::selection {
-  background: rgba(16, 185, 129, 0.24);
-  color: #064e3b;
+  background: rgba(239, 68, 68, 0.24);
+  color: #7f1d1d;
 }
 
 ::-webkit-scrollbar {
@@ -68,7 +68,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #a7f3d0;
+  background: #fecaca;
   border-radius: 999px;
   border: 2px solid var(--bg-base);
 }
@@ -80,11 +80,11 @@ body {
 @keyframes greenPulse {
   0%, 100% {
     transform: scale(1);
-    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.6);
   }
   50% {
     transform: scale(1.12);
-    box-shadow: 0 0 0 7px rgba(16, 185, 129, 0);
+    box-shadow: 0 0 0 7px rgba(239, 68, 68, 0);
   }
 }
 
@@ -97,8 +97,8 @@ body {
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-top: 3px solid var(--green-primary);
-  border-bottom: 1px solid #d1fae5;
-  box-shadow: 0 6px 24px rgba(6, 78, 59, 0.07);
+  border-bottom: 1px solid #fee2e2;
+  box-shadow: 0 6px 24px rgba(127, 29, 29, 0.07);
   padding: 12px 0;
 }
 
@@ -109,7 +109,7 @@ body {
 }
 
 .navbar-brand {
-  color: #064e3b !important;
+  color: #7f1d1d !important;
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 30px;
@@ -119,7 +119,7 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  background: linear-gradient(95deg, #064e3b 15%, #059669 65%, #10b981 100%);
+  background: linear-gradient(95deg, #7f1d1d 15%, #dc2626 65%, #ef4444 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   text-decoration: none;
@@ -133,37 +133,37 @@ body {
   flex-shrink: 0;
   border-radius: 50%;
   background: var(--green-vibrant);
-  box-shadow: 0 0 10px rgba(16, 185, 129, 0.7);
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.7);
   animation: greenPulse 1.8s infinite;
 }
 
 .navbar-toggler {
   color: var(--green-primary) !important;
-  border: 1px solid #6ee7b7 !important;
-  background: #ecfdf5;
+  border: 1px solid #fca5a5 !important;
+  background: #fef2f2;
   padding: 5px 12px;
   border-radius: 10px;
   font-size: 20px;
 }
 
 .nav-link {
-  color: #064e3b !important;
+  color: #7f1d1d !important;
   font-weight: 700;
   font-size: 13px;
   letter-spacing: 0.4px;
   text-transform: uppercase;
   padding: 8px 16px !important;
   border-radius: 999px;
-  border: 1px solid #d1fae5;
-  background: #f0fdf4;
+  border: 1px solid #fee2e2;
+  background: #fff5f5;
   transition: all 0.22s ease;
 }
 
 .nav-link:hover {
   color: #ffffff !important;
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: linear-gradient(135deg, #ef4444, #dc2626);
   border-color: var(--green-primary);
-  box-shadow: 0 6px 18px rgba(5, 150, 105, 0.28);
+  box-shadow: 0 6px 18px rgba(220, 38, 38, 0.28);
   text-decoration: none;
 }
 
@@ -221,11 +221,11 @@ body {
 }
 
 .back-btn:hover {
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: linear-gradient(135deg, #ef4444, #dc2626);
   color: #ffffff;
   border-color: var(--green-primary);
   transform: translateX(-4px);
-  box-shadow: 0 8px 20px rgba(5, 150, 105, 0.28);
+  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.28);
 }
 
 /* Matchup Face-Off Jumbotron Hero Card */
@@ -242,13 +242,13 @@ body {
       transparent 2px,
       transparent 16px
     ),
-    linear-gradient(135deg, #064e3b 0%, #059669 52%, #047857 100%);
-  border: 1px solid rgba(167, 243, 208, 0.5);
+    linear-gradient(135deg, #7f1d1d 0%, #dc2626 52%, #b91c1c 100%);
+  border: 1px solid rgba(254, 202, 202, 0.5);
   border-radius: 16px;
   padding: 18px 20px;
   margin-top: 14px;
   text-align: center;
-  box-shadow: 0 16px 36px rgba(5, 150, 105, 0.24);
+  box-shadow: 0 16px 36px rgba(220, 38, 38, 0.24);
 }
 
 .match-card::after {
@@ -330,7 +330,7 @@ body {
   flex: 0 0 auto !important;
   background: #ffffff;
   color: var(--green-primary);
-  border: 2px solid #a7f3d0;
+  border: 2px solid #fecaca;
   width: 48px;
   height: 48px;
   border-radius: 50%;
@@ -367,7 +367,7 @@ body {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #a7f3d0;
+  background: #fecaca;
   animation: greenPulse 1.6s infinite;
 }
 
@@ -401,7 +401,7 @@ body {
 
 .streamer-table td {
   padding: 16px 18px;
-  border-top: 1px solid #e2f3ea;
+  border-top: 1px solid #fde8e8;
   cursor: pointer;
   font-weight: 600;
   color: var(--text-primary);
@@ -434,7 +434,7 @@ body {
 }
 
 .watch-btn {
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: linear-gradient(135deg, #ef4444, #dc2626);
   border: none;
   color: #ffffff;
   padding: 8px 18px;
@@ -443,14 +443,14 @@ body {
   font-size: 13px;
   letter-spacing: 0.3px;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.28);
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.28);
   transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
 }
 
 .watch-btn:hover {
   filter: brightness(1.06);
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(5, 150, 105, 0.38);
+  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.38);
 }
 
 @media (max-width: 1000px) {
@@ -582,7 +582,7 @@ body {
   font-size: 15px;
   font-weight: 800;
   line-height: 22px;
-  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.35);
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.35);
 }
 
 .close-ad:hover {
@@ -648,7 +648,7 @@ body {
   justify-content: center;
   cursor: pointer;
   line-height: 1;
-  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.35);
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.35);
 }
 
 .footerClose:hover {
@@ -754,7 +754,7 @@ body {
 }
 
 .discord-card:hover {
-  background: linear-gradient(135deg, #ffffff 0%, #ecfdf5 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #fef2f2 100%);
   border-color: var(--green-vibrant);
   transform: translateY(-2px);
   box-shadow: var(--shadow-hover);
@@ -821,7 +821,7 @@ body {
 }
 
 .footer-site-name a {
-  background: linear-gradient(95deg, #064e3b 15%, #059669 65%, #10b981 100%);
+  background: linear-gradient(95deg, #7f1d1d 15%, #dc2626 65%, #ef4444 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   text-decoration: none;
@@ -835,7 +835,7 @@ body {
   margin: 14px 0;
   font-weight: 400;
   font-size: 13px;
-  color: #4b6359;
+  color: #7a5252;
   text-align: left;
 }
 
@@ -859,8 +859,8 @@ body {
   text-decoration: none;
   padding: 7px 16px;
   border-radius: 999px;
-  border: 1px solid #d1fae5;
-  background: #f0fdf4;
+  border: 1px solid #fee2e2;
+  background: #fff5f5;
   transition: all 0.2s ease;
 }
 
@@ -868,7 +868,7 @@ body {
   color: #ffffff;
   background: var(--green-primary);
   border-color: var(--green-primary);
-  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.28);
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.28);
   text-decoration: none;
 }
 
@@ -884,8 +884,8 @@ body {
 
 
 /* ---- StreamEast original wordmark ---- */
-.navbar-brand { gap: 10px; padding: 0; background: none !important; color: #064e3b !important; -webkit-text-fill-color: initial; }
+.navbar-brand { gap: 10px; padding: 0; background: none !important; color: #7f1d1d !important; -webkit-text-fill-color: initial; }
 .navbar-brand::before { content: none !important; display: none !important; }
 .navbar-brand .site-mark { display: block; width: 34px; height: 34px; flex: 0 0 auto; }
-.navbar-brand .site-title { display: block; color: #064e3b; font-family: var(--font-display); font-size: 30px; font-weight: 800; font-style: italic; letter-spacing: 0.6px; line-height: 1; text-transform: uppercase; background: linear-gradient(95deg, #064e3b 15%, #059669 65%, #10b981 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.navbar-brand .site-title { display: block; color: #7f1d1d; font-family: var(--font-display); font-size: 30px; font-weight: 800; font-style: italic; letter-spacing: 0.6px; line-height: 1; text-transform: uppercase; background: linear-gradient(95deg, #7f1d1d 15%, #dc2626 65%, #ef4444 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
 @media (max-width: 600px) { .navbar-brand { gap: 8px; } .navbar-brand .site-mark { width: 30px; height: 30px; } .navbar-brand .site-title { font-size: 24px; } }
