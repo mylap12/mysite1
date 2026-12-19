@@ -1,8 +1,738 @@
-<html>
-  <head>
-    <title>Hello World!</title>
-  </head>
-  <body>
-    <h1>Hello World!</h1>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Streameast - Free Live Sports Streams NBA, NFL, NHL, UFC, Soccer</title>
+  <meta name="description"
+    content="StreamEast connects sports fans with NBA basketball, Boxing events, UFC fights, NCAAF football, and Soccer competitions. Browse featured games, explore league coverage, view match listings, and stay informed about the latest action across the sporting world.">
+  <meta name="keywords"
+    content="StreamEast free HD sports, StreamEast NBA coverage, StreamEast boxing events, StreamEast UFC action, StreamEast NCAAF games, StreamEast soccer fixtures, StreamEast professional basketball, StreamEast combat sports, StreamEast American football, StreamEast international soccer, StreamEast live game listings, StreamEast sports calendar, StreamEast upcoming competitions, StreamEast basketball matchups, StreamEast football schedule, StreamEast championship fixtures, StreamEast major league sports, StreamEast global tournaments, StreamEast daily game updates, StreamEast team competitions, StreamEast fight schedules, StreamEast sporting highlights, StreamEast motorsport events, StreamEast Formula 1 racing, StreamEast MotoGP competitions, StreamEast MLB baseball, StreamEast NHL hockey, StreamEast college football, StreamEast international tournaments, StreamEast sports season calendar">
+  <link rel="canonical" href="https://streameaste.site/">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://streameaste.site/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is StreamEast?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "StreamEast is an independent sports schedule and event-information resource. It lists live and upcoming events from ten sports categories with Eastern Time start times, statuses, search, filters and event details. It does not host or provide live streams."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I see live sports events on StreamEast?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Live Sports Now section shows events that the data provider marks as currently in progress, with a red Live badge. If nothing is live at the moment, the section says so and points you to the upcoming schedule below."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I browse upcoming sports schedules?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Upcoming Sports Schedule lists events that have not started yet, sorted by start time, with dates, ET start times (or “Time TBC” when no start time is confirmed), venues where available and event details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which sports are covered?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The schedule covers ten categories: NFL, NBA, NHL, MLB, Soccer, UFC, MMA, WWE, Golf and Formula 1."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What timezone does the schedule use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All events are shown in Eastern Time (ET), which is Eastern Standard Time (EST) in winter and Eastern Daylight Time (EDT) during daylight saving."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the website convert times automatically to local time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. All start times are displayed in Eastern Time and are not converted to your local zone. If you live in another time zone, adjust the listed time yourself — for example, Central Time is generally one hour behind ET and Pacific Time is generally three hours behind."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I find an NFL or NBA game?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Type a team name such as “Eagles” or “Lakers” into the search box above the upcoming schedule, or use the sport filter buttons to show only NFL or NBA events. Search and filters can be combined."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I filter events by sport?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The filter buttons above the upcoming schedule let you view one category at a time — NFL, NBA, NHL, MLB, Soccer, UFC, MMA, WWE, Golf or Formula 1 — or return to All Sports to see everything."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do Live, Upcoming, and Final mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "“Live” means the event is currently in progress according to the data provider, “Upcoming” means it has not started yet, and “Final” means it has concluded. Statuses come from TheSportsDB and may lag behind real-world changes; StreamEast does not mark an event Live based only on its scheduled time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often does the schedule update?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The schedule loads data from TheSportsDB when the page opens and whenever you press Refresh. It is not a continuous real-time feed, and provider updates for live status or start times may occasionally be delayed, so refresh before relying on a time and confirm important details with official sources."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens when an event is postponed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If the data provider reflects a postponement, the event's status or time may update on the board, or the time may show as Time TBC. Because updates can lag, confirm the new date and time with the official league or team source."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can US viewers verify official broadcaster information?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check the official league or broadcaster websites — such as nfl.com, nba.com, nhl.com, mlb.com, ufc.com and espn.com — for confirmed broadcast and streaming details in the United States. Availability varies by event, market and package."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the website host or provide live streams?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. StreamEast provides schedule and event information only. It does not host, transmit, embed or provide live streams. Use the official league or broadcaster sites for viewing details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can visitors report an incorrect schedule?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send a message on Telegram (t.me/Sports_Streams247) or Discord (discord.gg/qMa9vEshk) with the event name, date and a link to an official source showing the correction. The correction channels are also listed in the Contact section."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://streameaste.site/#organization",
+  "name": "StreamEast",
+  "url": "https://streameaste.site/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://streameaste.site/assets/logo-mark.png",
+    "width": 512,
+    "height": 512
+  }
+}
+  </script>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="StreamEast">
+  <meta property="og:url" content="https://streameaste.site/">
+  <meta property="og:title" content="Streameast - Free Live Sports Streams NBA, NFL, NHL, UFC, Soccer">
+  <meta property="og:description" content="Browse live and upcoming sports events across multiple leagues, with event statuses and start times in Eastern Time.">
+  <meta property="og:image" content="https://streameaste.site/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:secure_url" content="https://streameaste.site/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="StreamEast sports schedule with live, upcoming and final event status labels">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Streameast - Free Live Sports Streams NBA, NFL, NHL, UFC, Soccer">
+  <meta name="twitter:description" content="Browse live and upcoming sports events across multiple leagues, with event statuses and start times in Eastern Time.">
+  <meta name="twitter:image" content="https://streameaste.site/assets/og-image.png">
+  <meta name="twitter:image:alt" content="StreamEast sports schedule with live, upcoming and final event status labels">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#065f46">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container nav-inner"><a class="navbar-brand" href="./" aria-label="StreamEast home"><img class="site-mark" src="assets/favicon.svg" alt="" width="34" height="34" decoding="async"><span class="site-title">StreamEast</span></a><button class="navbar-toggler"
+        type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">☰</button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">UFC Streams</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">NFL Streams</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">NBA Streams</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">CFB Streams</a></li>
+      </div>
+    </div>
+  </nav>
+
+  <div class="main-wrapper">
+    <div class="container container-main">
+      <div class="row">
+        <div class="col-lg-8">
+          <div class="stream-banner" id="schedule">
+            <h1>StreamEast <span class="accent">Sports Schedule</span> – Live &amp; Upcoming NFL, NBA, MLB, Soccer &amp; More</h1>
+            <p>Live and upcoming NFL, NBA, NHL, MLB, Soccer, UFC, MMA, WWE, Golf and Formula 1 schedules. Find events, search teams and check start times in Eastern Time (ET).</p>
+            <p>Independent sports schedule and event-information resource.</p>
+          </div>
+          <div class="page-date" id="currentDate"></div>
+          <div class="search-box"><svg class="search-icon" xmlns="http://www.w3.org/2000/svg" height="22px"
+              viewBox="0 -960 960 960" width="22px" fill="currentColor">
+              <path
+                d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z" />
+            </svg><input type="text" placeholder="Search teams..."></div>
+          <div id="matchList" class="match-list" aria-busy="true"></div>
+          <div class="no-matches" style="display:none;"><svg xmlns="http://www.w3.org/2000/svg" height="48px"
+              viewBox="0 -960 960 960" width="48px" fill="#b91c1c">
+              <path
+                d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z" />
+            </svg>
+            <h3>No matches found for "<span class="query-text"></span>"</h3>
+            <p>Try searching for another sport or event name.</p>
+          </div>
+          <div class="no-league" style="display:none;"><svg xmlns="http://www.w3.org/2000/svg" height="48px"
+              viewBox="0 -960 960 960" width="48px" fill="#b91c1c">
+              <path
+                d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z" />
+            </svg>
+            <h3>No League found for "<span class="query-text"></span>"</h3>
+            <p>Try searching for another sport or event name.</p>
+          </div>
+                    <!-- ============ OUR ARTICLE (verbatim from Streameast Article) ============ -->
+          <div class="container7" id="guide">
+          <div class="article-wrap">
+      <aside class="article-toc" aria-label="On this page">
+        <p class="toc-title">On This Page</p>
+        <nav class="toc-list" aria-label="Guide sections">
+          <a href="#how-to-use">How to Use the Schedule</a>
+          <a href="#categories">Sports &amp; Categories Covered</a>
+          <a href="#statuses">Event Cards &amp; Statuses</a>
+          <a href="#eastern-time">Eastern Time (ET)</a>
+          <a href="#sports-guide">How Sports Structure Schedules</a>
+          <a href="#schedule-changes">Postponed Games &amp; Changes</a>
+          <a href="#official-sources">Official Sources &amp; Broadcasters</a>
+          <a href="#data-sources">Data Sources &amp; Accuracy</a>
+          <a href="#faq">Frequently Asked Questions</a>
+          <a href="#contact">Contact &amp; Corrections</a>
+        </nav>
+      </aside>
+
+      <div class="article-body">
+
+        
+        <section id="how-to-use" class="guide-block" aria-labelledby="how-to-use-title">
+          <h2 id="how-to-use-title">How to Use the Sports Schedule</h2>
+          <p>The StreamEast <strong>Live &amp; Upcoming Sports Schedule</strong> brings events from ten sports categories onto one easy-to-scan page. Whether you are checking what is happening right now, planning around a weekend of football, or looking for a fight card, each event shows its competition, date, Eastern Time start and current status.</p>
+
+          <h3>Finding live events</h3>
+          <p>The <strong>Live Sports Now</strong> section at the top of the schedule lists events that the data provider marks as in progress. Live cards carry a red <strong>Live</strong> badge and a tinted border so they stand out at a glance. If nothing is live at the moment, the section says so and points you to the upcoming schedule below — it never guesses that an event is live just because its start time has passed.</p>
+
+          <h3>Browsing upcoming events</h3>
+          <p>The <strong>Upcoming Sports Schedule</strong> below the live list shows events that have not started yet, ordered by start time. Each entry has its own card, and the board loads the latest available data when the page opens. Press <strong>Refresh</strong> at any time to request a fresh copy from the data provider for both the live and upcoming lists; the timestamp beside the button shows when the schedule was last updated.</p>
+
+          <h3>Searching for a team or event</h3>
+          <p>Type into the search box above the upcoming schedule to narrow the list by team name, event title or competition. Partial names are enough — enter “Lakers” to find Los Angeles Lakers games, or “UFC” to bring up fight cards. The search runs in your browser and updates the list as you type.</p>
+
+          <h3>Filtering by sport</h3>
+          <p>The filter buttons below the search box let you focus the upcoming schedule on a single category: NFL, NBA, NHL, MLB, Soccer, UFC, MMA, WWE, Golf or Formula 1. Choose <strong>All Sports</strong> to return to the full list. Search and filters work together, so you can select Soccer and then search for a club name to narrow the results further. If nothing matches, the board offers a one-click reset.</p>
+
+          <h3>Reading an event card</h3>
+          <p>Every card presents the same core details: sport category, competition, event title, venue where available, event date in Eastern Time, the scheduled start time (or “Time TBC” when a start time has not been confirmed) and a status badge. Live and Upcoming are separate states: a live event appears only in <strong>Live Sports Now</strong>, while an event that has not started yet appears only in the <strong>Upcoming Sports Schedule</strong>. Both are explained in the next section.</p>
+
+          <h3>Opening event details</h3>
+          <p>Select <strong>Event details</strong> on any card — live or upcoming — to open a fuller view of the event with its participants, venue, full date, ET start time and status, plus a link to the relevant official league or broadcaster site. Close the panel with the close button, the Escape key or by clicking outside it. The open event is also reflected in the address bar, so the details view can be bookmarked or shared.</p>
+
+          <h3>Keeping the board current</h3>
+          <p>Schedules move: games are flexed to different windows, race sessions shift and fight cards are adjusted. Refresh the board before relying on a time. If the data provider cannot be reached, the board shows a clear error message with a <strong>Try again</strong> button instead of pretending there are no events.</p>
+          <div class="callout">StreamEast is an independent schedule and event-information resource. It does not host, transmit or provide live streams — it tells you when events are scheduled and points you to official sources for viewing information.</div>
+        </section>
+
+        
+        <section id="categories" class="guide-block" aria-labelledby="categories-title">
+          <p class="guide-kicker">Coverage</p>
+          <h2 id="categories-title">Sports and Event Categories Covered</h2>
+          <p>StreamEast covers ten sports and event categories. Coverage and event volume vary by sport and season, so the board shows whichever live and upcoming events the data provider returns for each category at the time you load it.</p>
+
+          <div class="cat-grid">
+            <a class="cat-card" href="#schedule" data-filter-link="nfl">
+              <span class="cat-icon" aria-hidden="true">🏈</span>
+              <h3>NFL</h3>
+              <p>Pro football matchups from the NFL regular season and playoffs, including Thursday, Sunday and Monday games.</p>
+            </a>
+            <a class="cat-card" href="#schedule" data-filter-link="nba">
+              <span class="cat-icon" aria-hidden="true">🏀</span>
+              <h3>NBA</h3>
+              <p>Regular-season and playoff basketball from the NBA, where teams often play several times a week.</p>
+            </a>
+            <a class="cat-card" href="#schedule" data-filter-link="nhl">
+              <span class="cat-icon" aria-hidden="true">🏒</span>
+              <h3>NHL</h3>
+              <p>Ice hockey fixtures from the NHL regular season and the Stanley Cup Playoffs.</p>
+            </a>
+            <a class="cat-card" href="#schedule" data-filter-link="mlb">
+              <span class="cat-icon" aria-hidden="true">⚾</span>
+              <h3>MLB</h3>
+              <p>Baseball series, doubleheaders and postseason games from Major League Baseball.</p>
+            </a>
+            <a class="cat-card" href="#schedule" data-filter-link="soccer">
+              <span class="cat-icon" aria-hidden="true">⚽</span>
+              <h3>Soccer</h3>
+              <p>League, cup and continental fixtures from major soccer competitions around the world.</p>
+            </a>
+            <a class="cat-card" href="#schedule" data-filter-link="ufc">
+              <span class="cat-icon" aria-hidden="true">🥊</span>
+              <h3>UFC</h3>
+              <p>Numbered cards and Fight Night events from the UFC, from early prelims through the main event.</p>
+            </a>
+            <a class="cat-card" href="#schedule" data-filter-link="mma">
+              <span class="cat-icon" aria-hidden="true">🤼</span>
+              <h3>MMA</h3>
+              <p>Mixed martial arts events from promotions beyond the UFC, listed under their own category.</p>
+            </a>
+            <a class="cat-card" href="#schedule" data-filter-link="wwe">
+              <span class="cat-icon" aria-hidden="true">💪</span>
+              <h3>WWE</h3>
+              <p>Weekly television episodes and premium live events from World Wrestling Entertainment.</p>
+            </a>
+            <a class="cat-card" href="#schedule" data-filter-link="golf">
+              <span class="cat-icon" aria-hidden="true">⛳</span>
+              <h3>Golf</h3>
+              <p>Professional tournament schedules, including final rounds and multi-day event windows.</p>
+            </a>
+            <a class="cat-card" href="#schedule" data-filter-link="f1">
+              <span class="cat-icon" aria-hidden="true">🏎️</span>
+              <h3>Formula 1</h3>
+              <p>Grand Prix weekends, including practice sessions, qualifying, sprint sessions and the race.</p>
+            </a>
+          </div>
+
+          <p>Each category has its own filter button on the upcoming schedule, and a category also appears in <strong>Live Sports Now</strong> whenever one of its events is in progress. During an off-season or a quiet stretch of a competition's calendar, a category may show no listed events until the next fixtures are published — the All Sports view still shows everything that is currently listed.</p>
+        </section>
+
+        
+        <section id="statuses" class="guide-block" aria-labelledby="statuses-title">
+          <p class="guide-kicker">Reading the Board</p>
+          <h2 id="statuses-title">Understanding Event Cards and Statuses</h2>
+          <p>Each card in the <strong>Live Sports Now</strong> and <strong>Upcoming Sports Schedule</strong> sections answers three questions quickly: what the event is, when it is scheduled in Eastern Time and where it stands right now.</p>
+          <p>A card shows the sport category and competition at the top, followed by the event title or matchup, then the date and start time in ET together with the venue where the provider lists one. A status badge on the top right shows the event's current state.</p>
+
+          <ul class="status-list">
+            <li>
+              <span class="badge badge-live">Live</span>
+              <p>The event is currently in progress according to the data provider. Live events appear in <strong>Live Sports Now</strong> and carry a pulsing red badge.</p>
+            </li>
+            <li>
+              <span class="badge badge-upcoming">Upcoming</span>
+              <p>The event has not started according to the data provider. Upcoming events appear in the <strong>Upcoming Sports Schedule</strong>, ordered by start time. If the provider has not confirmed a start time, the card reads <strong>Time TBC</strong> instead of guessing.</p>
+            </li>
+            <li>
+              <span class="badge badge-final">Final</span>
+              <p>The event has concluded according to the data provider. Completed events are not mixed into the live or upcoming lists.</p>
+            </li>
+          </ul>
+
+          <h3>Statuses come from the data provider</h3>
+          <p>Status labels are supplied by TheSportsDB, not calculated from the clock. Only events the provider reports as Live appear in Live Sports Now, and only events reported as Upcoming appear in the Upcoming Sports Schedule; the board never marks an event Live simply because its scheduled start time has passed. Provider updates can lag behind real-world changes — a game heading to extra time, a fight card running long or a weather delay may take a moment to appear. Refresh the board and check the official league or broadcaster source for time-sensitive decisions.</p>
+
+          <h3>Dates and times on the card</h3>
+          <p>The date and time shown are converted to Eastern Time, so they can differ from the venue's local calendar date for events held late at night or in other parts of the world. When no confirmed start time exists, the card shows the event's date with “Time TBC”.</p>
+        </section>
+
+        
+        <section id="eastern-time" class="guide-block" aria-labelledby="eastern-time-title">
+          <p class="guide-kicker">Time Zone</p>
+          <h2 id="eastern-time-title">Understanding Eastern Time (ET)</h2>
+          <p>Every time on StreamEast is displayed in <strong>Eastern Time (ET)</strong> so the whole schedule shares one reference clock. Eastern Time is not a single fixed offset: in winter, most of the Eastern United States runs on Eastern Standard Time (EST, UTC−5); in spring, clocks shift forward one hour to Eastern Daylight Time (EDT, UTC−4) until autumn. A game listed for 8:00 PM ET is 8:00 PM EST in January and 8:00 PM EDT in July.</p>
+
+          <h3>Converting ET to your local time</h3>
+          <p>StreamEast does <strong>not</strong> automatically convert event times to your local time zone. There is no local-time setting or location detection, so if you live outside the Eastern Time Zone you should adjust listed times yourself. The table below gives the usual offsets from ET.</p>
+
+          <div class="table-wrap">
+            <table class="tz-table">
+              <thead>
+                <tr>
+                  <th scope="col">Time zone</th>
+                  <th scope="col">Difference from ET</th>
+                  <th scope="col">Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Eastern Time (ET)</td><td>Reference</td><td>EST (UTC−5) in winter, EDT (UTC−4) during daylight saving</td></tr>
+                <tr><td>Central Time (CT)</td><td>Generally 1 hour behind</td><td>Follows daylight saving with ET</td></tr>
+                <tr><td>Mountain Time (MT)</td><td>Generally 2 hours behind</td><td>Follows daylight saving with ET, except most of Arizona</td></tr>
+                <tr><td>Pacific Time (PT)</td><td>Generally 3 hours behind</td><td>Follows daylight saving with ET</td></tr>
+                <tr><td>Alaska Time (AKT)</td><td>Generally 4 hours behind</td><td>Most of Alaska observes daylight saving</td></tr>
+                <tr><td>Hawaii Time (HST)</td><td>5 hours behind in winter, 6 in summer</td><td>Hawaii does not observe daylight saving</td></tr>
+                <tr><td>Aleutian Islands</td><td>Generally 5 hours behind</td><td>Parts of the Aleutians observe daylight saving (HDT)</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>For example, a game listed at 8:00 PM ET generally starts at 7:00 PM CT, 6:00 PM MT and 5:00 PM PT. During daylight saving months those offsets still apply between ET and most other U.S. zones, because they change their clocks together.</p>
+
+          <h3>Areas with different daylight-saving rules</h3>
+          <p>Most of Arizona and all of Hawaii do not observe daylight saving time, so their difference from ET grows by an hour in summer. During Eastern Daylight Time, most of Arizona is three hours behind ET instead of two, and Hawaii is six hours behind instead of five. The Aleutian Islands are different: parts of the Aleutians do observe daylight saving time, switching to Hawaii–Aleutian Daylight Time (UTC−9) in summer, which keeps their offset from ET at five hours year-round. If you are in a location with different clock rules — or you are outside the United States — confirm the current offset before an event starts.</p>
+
+          <h3>Event dates can shift across midnight</h3>
+          <p>Because both the date and the time are shown in ET, events that take place late at night or early in the morning in another part of the world may appear on a different calendar date than the venue's local date. Trust the ET date and time shown on the card when planning.</p>
+        </section>
+
+        
+        <section id="sports-guide" class="guide-block" aria-labelledby="sports-guide-title">
+          <p class="guide-kicker">Sport Guides</p>
+          <h2 id="sports-guide-title">How Different Sports Structure Their Schedules</h2>
+          <p>Each sport fills its calendar differently. Knowing the basic shape of a season, a tournament or an event weekend makes it easier to interpret what appears on the board — and to judge when a listing might change.</p>
+
+          <h3>NFL</h3>
+          <p>The NFL regular season runs for 18 weeks, with each of the 32 teams playing 17 games and taking one bye week. Most games are played on Sundays, with a Thursday night game opening each week, a Monday night game closing it, and occasional Saturday or international fixtures. After the regular season, 14 teams — seven from each conference — enter a single-elimination playoff bracket made up of the Wild Card round, the Divisional round, the Conference Championships and the Super Bowl.</p>
+
+          <h3>NBA</h3>
+          <p>The NBA regular season features 30 teams playing 82 games each across the Eastern and Western Conferences. Games run almost daily from autumn into spring, so a team often appears several times in a single week. At the end of the regular season, a play-in tournament decides the final playoff places before 16 teams contest a best-of-seven playoff bracket that ends with the NBA Finals.</p>
+
+          <h3>NHL</h3>
+          <p>The NHL regular season has 32 teams playing 82 games each, split between the Eastern and Western Conferences. The league plays most nights during the season. Sixteen teams qualify for the Stanley Cup Playoffs, which are played over four best-of-seven rounds.</p>
+
+          <h3>MLB</h3>
+          <p>Major League Baseball's 30 teams play 162 regular-season games each, mostly arranged as series of two to four games between the same opponents. Doubleheaders can add a second game to one date, and rained-out games are rescheduled when possible. The postseason runs through the Wild Card Series (best-of-three), the Division Series (best-of-five), the League Championship Series (best-of-seven) and the World Series (best-of-seven).</p>
+
+          <h3>Soccer</h3>
+          <p>Soccer calendars differ around the world. Many European domestic leagues run from August to May, while leagues in North America follow their own seasonal schedules. League fixtures share the calendar with domestic cups, continental club competitions and international windows, so clubs can play two or three times in a week and fixtures may move for broadcast or cup progress. The Soccer category can include league, cup and continental matches.</p>
+
+          <h3>UFC and other MMA promotions</h3>
+          <p>The UFC schedules events throughout the year, including numbered events and Fight Night cards. A typical card is split into early prelims, prelims and the main card, with the main event closing the show. A listed start time usually refers to the start of the broadcast rather than the main-event walkout. Other mixed martial arts promotions run their own schedules and are grouped under the broader MMA category, separate from UFC.</p>
+
+          <h3>WWE</h3>
+          <p>WWE's schedule combines weekly television programming with larger premium live events. Episodic shows air on a regular weekly rhythm, while premium live events take place at intervals across the year. Because WWE is scripted entertainment rather than a competitive league, its calendar is planned around television and event schedules; cards and start times can still change, so check official sources for the latest details.</p>
+
+          <h3>Golf</h3>
+          <p>Professional golf tournaments are usually four-round events running Thursday through Sunday, with a cut after two rounds in many stroke-play tournaments. Formats vary, though: some events have no cut, and team or match-play competitions use different structures. Weekend final rounds are the most common viewing window, but tee times spread across several hours and can move for weather.</p>
+
+          <h3>Formula 1</h3>
+          <p>Formula 1 race weekends generally run from Friday to Sunday. A standard weekend includes practice sessions, a qualifying session that sets the starting grid and the Grand Prix. Selected weekends use a sprint format: one practice session, Sprint Qualifying, the Sprint race, Grand Prix qualifying and then the Grand Prix. Session times depend on the host country's time zone, so races in Europe, Asia and the Middle East often appear in the early morning hours in Eastern Time.</p>
+        </section>
+
+        
+        <section id="schedule-changes" class="guide-block" aria-labelledby="schedule-changes-title">
+          <p class="guide-kicker">Schedule Changes</p>
+          <h2 id="schedule-changes-title">Postponed Games, Delays, and Schedule Changes</h2>
+          <p>Even carefully published schedules change. StreamEast shows what the data provider currently lists, but it is not an official league announcement — when an event matters to your plans, treat the official source as the final word.</p>
+
+          <h3>Why events get moved</h3>
+          <ul class="prose-list">
+            <li><strong>Weather:</strong> rain, lightning, extreme heat or cold can delay or postpone outdoor events in baseball, soccer, golf and motorsport.</li>
+            <li><strong>Venue or travel problems:</strong> facility issues, unsafe conditions or travel disruption can force a change of time or venue.</li>
+            <li><strong>Broadcast and scheduling decisions:</strong> leagues and broadcasters occasionally move kickoff times or shift games between days.</li>
+            <li><strong>Competition progress:</strong> cup runs, playoff seeding and bracket results decide future fixtures and dates.</li>
+            <li><strong>Session adjustments:</strong> motorsport sessions and race weekends can be shortened or rescheduled for weather or safety.</li>
+          </ul>
+
+          <h3>What to expect on the board</h3>
+          <p>When the provider reflects a change, a card's status or start time may update. If a start time is no longer confirmed, the card may read <strong>Time TBC</strong>. Because feeds are not instant, there can be a lag between a league announcement and an update on StreamEast. Press Refresh or reload the page to request the latest data.</p>
+
+          <h3>Verify before you rely on it</h3>
+          <p>For anything important — travel, tickets, broadcasts or fantasy deadlines — confirm the details on the official league, team or broadcaster website. Each event's details panel links to the relevant official reference. If you notice a schedule problem on StreamEast, you can report it through the contact channels at the end of this guide.</p>
+        </section>
+
+        
+        <section id="official-sources" class="guide-block" aria-labelledby="official-sources-title">
+          <p class="guide-kicker">Official References</p>
+          <h2 id="official-sources-title">Official Sports Information and Broadcaster References</h2>
+          <p>StreamEast is an independent schedule and event-information resource. It is not a league, a team or a broadcaster, and it does not host, transmit, embed or provide live streams. For official schedules, rule changes, broadcast windows and streaming availability, go straight to the source.</p>
+
+          <h3>Checking schedules and broadcasts in the United States</h3>
+          <p>For viewers in the United States, official league and broadcaster websites are the best places to confirm kickoff times, broadcast networks, streaming services and any blackout or market restrictions. Broadcast and streaming rights vary by competition, region and package, so a game available in one market may not be available in another. Not every event has a verified U.S. broadcaster, and StreamEast does not list channels or streaming services unless broadcaster details can be verified.</p>
+
+          <h3>League and Broadcaster Reference Sites</h3>
+          <div class="sources-grid">
+            <a class="source-card" href="https://www.nfl.com/" target="_blank" rel="noopener">
+              <span class="source-name">NFL.com <span class="ext" aria-hidden="true">↗</span></span>
+              <span class="source-desc">Official NFL schedules, scores and league news</span>
+            </a>
+            <a class="source-card" href="https://www.nba.com/" target="_blank" rel="noopener">
+              <span class="source-name">NBA.com <span class="ext" aria-hidden="true">↗</span></span>
+              <span class="source-desc">Official NBA schedules, results and league news</span>
+            </a>
+            <a class="source-card" href="https://www.nhl.com/" target="_blank" rel="noopener">
+              <span class="source-name">NHL.com <span class="ext" aria-hidden="true">↗</span></span>
+              <span class="source-desc">Official NHL schedules, scores and league news</span>
+            </a>
+            <a class="source-card" href="https://www.mlb.com/" target="_blank" rel="noopener">
+              <span class="source-name">MLB.com <span class="ext" aria-hidden="true">↗</span></span>
+              <span class="source-desc">Official MLB schedules, scores and league news</span>
+            </a>
+            <a class="source-card" href="https://www.ufc.com/" target="_blank" rel="noopener">
+              <span class="source-name">UFC.com <span class="ext" aria-hidden="true">↗</span></span>
+              <span class="source-desc">Official UFC event cards, fight schedules and news</span>
+            </a>
+            <a class="source-card" href="https://www.espn.com/" target="_blank" rel="noopener">
+              <span class="source-name">ESPN.com <span class="ext" aria-hidden="true">↗</span></span>
+              <span class="source-desc">Sports media and broadcaster reference (not a league site)</span>
+            </a>
+          </div>
+
+          <p>The links above open external sites. The first five are official league websites; ESPN.com is a sports media and broadcaster reference rather than a league site. StreamEast is not affiliated with any league, broadcaster or reference site; they are provided so you can check official information directly.</p>
+        </section>
+
+        
+        <section id="data-sources" class="guide-block" aria-labelledby="data-sources-title">
+          <p class="guide-kicker">Data &amp; Accuracy</p>
+          <h2 id="data-sources-title">Sports Data Sources and Accuracy</h2>
+          <p>Schedule and event data on StreamEast is provided by <a href="https://www.thesportsdb.com/" target="_blank" rel="noopener">TheSportsDB</a>, a third-party sports data provider. TheSportsDB collects fixtures, results and event metadata across many sports and competitions. It is not an official database of any league, and StreamEast is not affiliated with TheSportsDB or any sports organization.</p>
+
+          <h3>Third-party data vs. official announcements</h3>
+          <p>Third-party schedule data is useful for a quick overview, but it can lag behind official announcements. Kickoff times, fight cards, session schedules and venues can change quickly, and coverage varies by sport and competition. Some events arrive without a confirmed start time, in which case the board shows <strong>Time TBC</strong> instead of guessing. Where third-party data and an official league announcement disagree, the league's own information is authoritative.</p>
+
+          <h3>How the board is built</h3>
+          <p>StreamEast loads schedule data from TheSportsDB when the page opens, and you can manually refresh the schedule at any time using the <strong>Refresh</strong> button. Events are de-duplicated by event ID and split by the provider's status field: events reported as Live appear in <strong>Live Sports Now</strong>, events reported as Upcoming are sorted by start time in the <strong>Upcoming Sports Schedule</strong>, and completed events are kept out of both lists. Start times are converted to Eastern Time for display. The board is not a continuous real-time data feed — it reflects the provider's response at the moment the page loaded or you last refreshed, and provider updates for live status or start times may occasionally be delayed. Re-check important events closer to start time.</p>
+
+          <h3>Data availability varies</h3>
+          <p>Event availability depends on the sport, the competition and the time of year. Off-seasons, international breaks and competition calendars mean a category can be quiet for a period, and some competitions may not appear in the provider's feed. When no events are returned, the live and upcoming sections say so rather than showing placeholder fixtures.</p>
+        </section>
+
+        
+        <section id="faq" class="guide-block" aria-labelledby="faq-title">
+          <p class="guide-kicker">Answers</p>
+          <h2 id="faq-title">Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <h3>What is StreamEast?</h3>
+              <p>StreamEast is an independent sports schedule and event-information resource. It lists live and upcoming events from ten sports categories with Eastern Time start times, statuses, search, filters and event details. It does not host or provide live streams.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Can I see live sports events on StreamEast?</h3>
+              <p>Yes. The Live Sports Now section shows events that the data provider marks as currently in progress, with a red Live badge. If nothing is live at the moment, the section says so and points you to the upcoming schedule below.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Can I browse upcoming sports schedules?</h3>
+              <p>Yes. The Upcoming Sports Schedule lists events that have not started yet, sorted by start time, with dates, ET start times (or “Time TBC” when no start time is confirmed), venues where available and event details.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Which sports are covered?</h3>
+              <p>The schedule covers ten categories: NFL, NBA, NHL, MLB, Soccer, UFC, MMA, WWE, Golf and Formula 1.</p>
+            </div>
+            <div class="faq-item">
+              <h3>What timezone does the schedule use?</h3>
+              <p>All events are shown in Eastern Time (ET), which is Eastern Standard Time (EST) in winter and Eastern Daylight Time (EDT) during daylight saving.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Does the website convert times automatically to local time?</h3>
+              <p>No. All start times are displayed in Eastern Time and are not converted to your local zone. If you live in another time zone, adjust the listed time yourself — for example, Central Time is generally one hour behind ET and Pacific Time is generally three hours behind.</p>
+            </div>
+            <div class="faq-item">
+              <h3>How can I find an NFL or NBA game?</h3>
+              <p>Type a team name such as “Eagles” or “Lakers” into the search box above the upcoming schedule, or use the sport filter buttons to show only NFL or NBA events. Search and filters can be combined.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Can I filter events by sport?</h3>
+              <p>Yes. The filter buttons above the upcoming schedule let you view one category at a time — NFL, NBA, NHL, MLB, Soccer, UFC, MMA, WWE, Golf or Formula 1 — or return to All Sports to see everything.</p>
+            </div>
+            <div class="faq-item">
+              <h3>What do Live, Upcoming, and Final mean?</h3>
+              <p>“Live” means the event is currently in progress according to the data provider, “Upcoming” means it has not started yet, and “Final” means it has concluded. Statuses come from TheSportsDB and may lag behind real-world changes; StreamEast does not mark an event Live based only on its scheduled time.</p>
+            </div>
+            <div class="faq-item">
+              <h3>How often does the schedule update?</h3>
+              <p>The schedule loads data from TheSportsDB when the page opens and whenever you press Refresh. It is not a continuous real-time feed, and provider updates for live status or start times may occasionally be delayed, so refresh before relying on a time and confirm important details with official sources.</p>
+            </div>
+            <div class="faq-item">
+              <h3>What happens when an event is postponed?</h3>
+              <p>If the data provider reflects a postponement, the event's status or time may update on the board, or the time may show as Time TBC. Because updates can lag, confirm the new date and time with the official league or team source.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Where can US viewers verify official broadcaster information?</h3>
+              <p>Check the official league or broadcaster websites — such as nfl.com, nba.com, nhl.com, mlb.com, ufc.com and espn.com — for confirmed broadcast and streaming details in the United States. Availability varies by event, market and package.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Does the website host or provide live streams?</h3>
+              <p>No. StreamEast provides schedule and event information only. It does not host, transmit, embed or provide live streams. Use the official league or broadcaster sites for viewing details.</p>
+            </div>
+            <div class="faq-item">
+              <h3>How can visitors report an incorrect schedule?</h3>
+              <p>Send a message on Telegram (t.me/Sports_Streams247) or Discord (discord.gg/qMa9vEshk) with the event name, date and a link to an official source showing the correction. The correction channels are also listed in the Contact section.</p>
+            </div>
+          </div>
+        </section>
+
+        
+        <section id="contact" class="guide-block" aria-labelledby="contact-title">
+          <p class="guide-kicker">Corrections</p>
+          <h2 id="contact-title">Contact and Corrections</h2>
+          <p>Found an event with the wrong start time, a missing fixture or a competition that should be listed? Corrections from visitors help keep the board useful. The fastest way to get a fix verified is to include a link to the official league or broadcaster page alongside the details.</p>
+          <ul class="prose-list">
+            <li><strong>Event name or matchup</strong> — as it appears on the board or should appear.</li>
+            <li><strong>Competition and date</strong> — including the Eastern Time start if relevant.</li>
+            <li><strong>What is wrong</strong> — what StreamEast shows and what it should show.</li>
+            <li><strong>An official source</strong> — a link to the league, team or broadcaster page confirming the change.</li>
+          </ul>
+          <div class="contact-grid">
+            <a class="contact-card" href="https://t.me/Sports_Streams247" target="_blank" rel="noopener">
+              <span class="cc-icon" aria-hidden="true">✈️</span>
+              <h3>Telegram</h3>
+              <p>Send schedule corrections and updates directly.</p>
+              <span class="cc-link">t.me/Sports_Streams247 <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="contact-card" href="https://discord.gg/qMa9vEshk" target="_blank" rel="noopener">
+              <span class="cc-icon" aria-hidden="true">💬</span>
+              <h3>Discord</h3>
+              <p>Join the community and report incorrect or missing events.</p>
+              <span class="cc-link">discord.gg/qMa9vEshk <span aria-hidden="true">↗</span></span>
+            </a>
+          </div>
+          <p>Telegram and Discord are external platforms with their own terms and privacy policies. Please do not share sensitive personal information.</p>
+        </section>
+
+      </div>
+    
+          </div>
+          </div>
+
+        </div>
+        <div class="col-lg-4">
+          <div class="sidebar">
+            <div class="discord-card">
+              <a href="https://discord.gg/qMa9vEshk" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 -28.5 256 256" class="discord-icon" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid" fill="#000000">
+                  <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                  <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                  <g id="SVGRepo_iconCarrier">
+                    <g>
+                      <path
+                        d="M216.856339,16.5966031 C200.285002,8.84328665 182.566144,3.2084988 164.041564,0 C161.766523,4.11318106 159.108624,9.64549908 157.276099,14.0464379 C137.583995,11.0849896 118.072967,11.0849896 98.7430163,14.0464379 C96.9108417,9.64549908 94.1925838,4.11318106 91.8971895,0 C73.3526068,3.2084988 55.6133949,8.86399117 39.0420583,16.6376612 C5.61752293,67.146514 -3.4433191,116.400813 1.08711069,164.955721 C23.2560196,181.510915 44.7403634,191.567697 65.8621325,198.148576 C71.0772151,190.971126 75.7283628,183.341335 79.7352139,175.300261 C72.104019,172.400575 64.7949724,168.822202 57.8887866,164.667963 C59.7209612,163.310589 61.5131304,161.891452 63.2445898,160.431257 C105.36741,180.133187 151.134928,180.133187 192.754523,160.431257 C194.506336,161.891452 196.298154,163.310589 198.110326,164.667963 C191.183787,168.842556 183.854737,172.420929 176.223542,175.320965 C180.230393,183.341335 184.861538,190.991831 190.096624,198.16893 C211.238746,191.588051 232.743023,181.531619 254.911949,164.955721 C260.227747,108.668201 245.831087,59.8662432 216.856339,16.5966031 Z M85.4738752,135.09489 C72.8290281,135.09489 62.4592217,123.290155 62.4592217,108.914901 C62.4592217,94.5396472 72.607595,82.7145587 85.4738752,82.7145587 C98.3405064,82.7145587 108.709962,94.5189427 108.488529,108.914901 C108.508531,123.290155 98.3405064,135.09489 85.4738752,135.09489 Z M170.525237,135.09489 C157.88039,135.09489 147.510584,123.290155 147.510584,108.914901 C147.510584,94.5396472 157.658606,82.7145587 170.525237,82.7145587 C183.391518,82.7145587 193.761324,94.5189427 193.539891,108.914901 C193.539891,123.290155 183.391518,135.09489 170.525237,135.09489 Z"
+                        fill="#5865F2" fill-rule="nonzero"> </path>
+                    </g>
+                  </g>
+                </svg>
+                <span class="discord-text">Discord</span>
+              </a>
+            </div>
+            <div class="discord-card">
+              <a href="https://t.me/Sports_Streams247" target="_blank" rel="noopener noreferrer">
+
+                <svg viewBox="0 0 256 256" version="1.1" class="discord-icon" xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid" fill="#000000">
+
+                  <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                  <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+
+                  <g id="SVGRepo_iconCarrier">
+                    <g>
+                      <path
+                        d="M128,0 C57.307,0 0,57.307 0,128 L0,128 C0,198.693 57.307,256 128,256 L128,256 C198.693,256 256,198.693 256,128 L256,128 C256,57.307 198.693,0 128,0 L128,0 Z"
+                        fill="#40B3E0">
+                      </path>
+
+                      <path
+                        d="M190.2826,73.6308 L167.4206,188.8978 C167.4206,188.8978 164.2236,196.8918 155.4306,193.0548 L102.6726,152.6068 L83.4886,143.3346 L51.1946,132.4626 C51.1946,132.4626 46.2386,130.7046 45.7586,126.8678 C45.2796,123.0306 51.3546,120.9528 51.3546,120.9528 L179.7306,70.5928 C179.7306,70.5928 190.2826,65.9565 190.2826,73.6308"
+                        fill="#FFFFFF">
+                      </path>
+
+                      <path
+                        d="M98.6178,187.6035 C98.6178,187.6035 97.0778,187.4595 95.1588,181.3835 C93.2408,175.3085 83.4888,143.3345 83.4888,143.3345 L161.0258,94.0945 C161.0258,94.0945 165.5028,91.3765 165.3428,94.0945 C165.3428,94.0945 166.1418,94.5735 163.7438,96.8115 C161.3458,99.0505 102.8328,151.6475 102.8328,151.6475"
+                        fill="#D2E5F1">
+                      </path>
+
+                      <path
+                        d="M122.9015,168.1154 L102.0335,187.1414 C102.0335,187.1414 100.4025,188.3794 98.6175,187.6034 L102.6135,152.2624"
+                        fill="#B5CFE4">
+                      </path>
+                    </g>
+                  </g>
+                </svg>
+
+                <span class="discord-text">Telegram</span>
+              </a>
+            </div>
+            <div class="et-card">
+              <div class="et-head"><svg xmlns="http://www.w3.org/2000/svg" height="18" viewBox="0 -960 960 960"
+                  width="18" fill="#b91c1c">
+                  <path
+                    d="m612-292 56-56-148-148v-184h-80v216l172 172ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Z" />
+                </svg>EASTERN TIME (ET)</div>
+              <div class="et-time" id="etTime"></div>
+              <div class="et-date" id="etDate"></div>
+              <div class="et-match-time"><svg xmlns="http://www.w3.org/2000/svg" height="18" viewBox="0 -960 960 960"
+                  width="18" fill="#fff">
+                  <path
+                    d="m612-292 56-56-148-148v-184h-80v216l172 172ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Z" />
+                </svg>All scheduled times are displayed in ET</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+      <div class="footer-content">
+        <p class="footer-site-name"><a href="./" target="_blank">StreamEast</a></p>
+
+        <p class="footer-disclaimer">
+          <strong>Disclaimer:</strong> StreamEast only provides live schedule, scores and legal streaming options and does not provide, host or link any live stream or live stream link. StreamEast operates as an independent online resource providing informational
+          content about sporting activities, athletic organizations, professional competitions and events held across
+          different regions. It is not owned by, connected to, sponsored by, or officially supported by any sports
+          federation, league administrator, team organization, player, tournament organizer, television network or
+          digital broadcasting provider. References to company names, sporting brands, logos, images, trademarks and
+          other recognizable assets are included strictly to identify the subjects being discussed. All such materials
+          remain the property of their respective owners, and their use or mention does not establish any form of
+          authorization, sponsorship, representation or commercial association.
+
+          <strong>StreamEast</strong> may publish editorial information concerning sporting events, including league
+          overviews, team details, player-related material, competition notices, fixture listings and championship
+          developments. Published information can become outdated or change as a result of revised schedules,
+          administrative announcements, event cancellations or unforeseen circumstances. Although reasonable care may be
+          taken when preparing website content, no guarantee is made regarding its accuracy, completeness, reliability
+          or uninterrupted availability. Readers are encouraged to consult official league websites, event organizers
+          and relevant authorities when confirming information. Each visitor is responsible for ensuring that their
+          website usage and online activities comply with the laws and regulations applicable in their location.
+        </p>
+        <p class="footer-links"><a href="#guide">Guide</a> <a href="contact/">Contact</a> <a href="privacy-policy/">Privacy Policy</a> <a
+            href="dmca/">DMCA</a></p>
+      </div>
+    </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/board.js" defer></script>
+<!-- Histats.com  START  (aync)-->
+<script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,5070001,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5070001&101" alt="web hit counter" border="0"></a></noscript>
+<!-- Histats.com  END  -->
+<script id="aclib" type="text/javascript" src="//acscdn.com/script/aclib.js"></script>
+
+<script type="text/javascript">
+    aclib.runPop({
+        zoneId: '12576358',
+    });
+</script>
+</body>
+
 </html>

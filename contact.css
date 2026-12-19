@@ -1,0 +1,311 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg-base: #f4faf6;
+  --bg-card: #ffffff;
+  --green-primary: #059669;
+  --green-vibrant: #10b981;
+  --green-deep: #064e3b;
+  --green-dark: #065f46;
+  --green-tint: #ecfdf5;
+  --green-border: #a7f3d0;
+  --text-primary: #06281e;
+  --text-secondary: #334e44;
+  --border-subtle: #d9ece2;
+  --shadow-card: 0 6px 22px rgba(6, 78, 59, 0.07), 0 1px 3px rgba(6, 78, 59, 0.04);
+  --font-display: 'Barlow Condensed', 'Inter', sans-serif;
+  --font-body: 'Outfit', 'Inter', 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-body);
+  background-color: var(--bg-base);
+  background-image:
+    radial-gradient(ellipse 65% 45% at 10% -5%, rgba(16, 185, 129, 0.11), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 90% 0%, rgba(5, 150, 105, 0.08), transparent 65%),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(5, 150, 105, 0.018) 0px,
+      rgba(5, 150, 105, 0.018) 1px,
+      transparent 1px,
+      transparent 14px
+    );
+  background-attachment: fixed;
+  color: var(--text-primary);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(16, 185, 129, 0.24);
+  color: #064e3b;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a7f3d0;
+  border-radius: 999px;
+  border: 2px solid var(--bg-base);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--green-primary);
+}
+
+@keyframes greenPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6);
+  }
+  50% {
+    transform: scale(1.12);
+    box-shadow: 0 0 0 7px rgba(16, 185, 129, 0);
+  }
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 3px solid var(--green-primary);
+  border-bottom: 1px solid #d1fae5;
+  box-shadow: 0 6px 24px rgba(6, 78, 59, 0.07);
+  padding: 12px 0;
+}
+
+.nav-inner {
+  max-width: 1250px;
+  margin: auto;
+  width: 100%;
+}
+
+.navbar-brand {
+  color: #064e3b !important;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 30px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  font-style: italic;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(95deg, #064e3b 15%, #059669 65%, #10b981 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-decoration: none;
+}
+
+.navbar-brand::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--green-vibrant);
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.7);
+  animation: greenPulse 1.8s infinite;
+}
+
+.navbar-toggler {
+  color: var(--green-primary) !important;
+  border: 1px solid #6ee7b7 !important;
+  background: #ecfdf5;
+  padding: 5px 12px;
+  border-radius: 10px;
+}
+
+.nav-link {
+  color: #064e3b !important;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  padding: 8px 16px !important;
+  border-radius: 999px;
+  border: 1px solid #d1fae5;
+  background: #f0fdf4;
+  transition: all 0.22s ease;
+}
+
+.nav-link:hover {
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #10b981, #059669);
+  border-color: var(--green-primary);
+  box-shadow: 0 6px 18px rgba(5, 150, 105, 0.28);
+  text-decoration: none;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--green-primary);
+  background: #ffffff;
+  border: 1.5px solid var(--green-border);
+  border-radius: 999px;
+  text-decoration: none;
+  box-shadow: var(--shadow-card);
+  transition: all 0.22s ease;
+  margin-top: 24px;
+}
+
+.back-btn svg {
+  display: block;
+  fill: currentColor;
+}
+
+.back-btn:hover {
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: #ffffff;
+  border-color: var(--green-primary);
+  transform: translateX(-4px);
+  box-shadow: 0 8px 20px rgba(5, 150, 105, 0.28);
+}
+
+.contact-container {
+  max-width: 820px;
+  margin: 28px auto 60px;
+  padding: 36px 32px;
+  background: #ffffff;
+  border: 1px solid var(--border-subtle);
+  border-top: 4px solid var(--green-primary);
+  border-radius: 18px;
+  box-shadow: var(--shadow-card);
+}
+
+.contact-container h1 {
+  font-family: var(--font-display);
+  font-size: 34px;
+  line-height: 1.2;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #d1fae5;
+  text-align: start;
+  color: var(--green-deep);
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.contact-container p {
+  font-size: 16px;
+  margin-bottom: 18px;
+  color: var(--text-secondary);
+  font-weight: 400;
+  line-height: 1.72;
+}
+
+.contact-container strong {
+  color: var(--text-primary);
+}
+
+.email-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.email-box input {
+  flex: 1;
+  min-width: 200px;
+  padding: 15px 18px;
+  border-radius: 12px;
+  font-size: 16px;
+  background: var(--green-tint);
+  border: 1.5px dashed var(--green-vibrant);
+  color: var(--green-dark);
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  outline: none;
+}
+
+@media (max-width: 600px) {
+  .navbar-brand {
+    font-size: 24px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+  }
+
+  .contact-container {
+    margin: 20px 0 40px;
+    padding: 24px 18px;
+    border-radius: 14px;
+  }
+
+  .contact-container h1 {
+    font-size: 26px;
+  }
+
+  .email-box {
+    flex-direction: column;
+  }
+
+  .email-box button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar-brand::before {
+    animation: none;
+  }
+
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* Our Telegram / Discord links in the contact box */
+.email-box a {
+display: inline-flex;
+align-items: center;
+padding: 13px 18px;
+border-radius: 12px;
+font-size: 16px;
+font-weight: 700;
+letter-spacing: 0.3px;
+text-decoration: none;
+color: var(--green-dark);
+background: var(--green-tint);
+border: 1.5px dashed var(--green-vibrant);
+}
+.email-box a:hover { border-style: solid; }
+
+
+/* ---- StreamEast original wordmark ---- */
+.navbar-brand { gap: 10px; padding: 0; background: none !important; color: #064e3b !important; -webkit-text-fill-color: initial; }
+.navbar-brand::before { content: none !important; display: none !important; }
+.navbar-brand .site-mark { display: block; width: 34px; height: 34px; flex: 0 0 auto; }
+.navbar-brand .site-title { display: block; color: #064e3b; font-family: var(--font-display); font-size: 30px; font-weight: 800; font-style: italic; letter-spacing: 0.6px; line-height: 1; text-transform: uppercase; background: linear-gradient(95deg, #064e3b 15%, #059669 65%, #10b981 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+@media (max-width: 600px) { .navbar-brand { gap: 8px; } .navbar-brand .site-mark { width: 30px; height: 30px; } .navbar-brand .site-title { font-size: 24px; } }
